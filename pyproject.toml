@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctf-toolkit"
+version = "0.1.0"
+description = "small zero-dep python cli for ctf crypto, encoding, hashid, entropy and file triage"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Hammad", email = "graveyard.pc951@gmail.com" }]
+keywords = ["ctf", "crypto", "forensics", "xor", "entropy", "encoding"]
+
+[project.scripts]
+ctf-toolkit = "ctf_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ctf_toolkit*"]
